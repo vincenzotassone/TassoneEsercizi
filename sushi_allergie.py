@@ -70,6 +70,8 @@ def main():
 
     print("\n=== MENU TIPICI DA EVITARE ===")
     if not menu_rischio:
+
+
         print("  Nessun menu contiene questo allergene.")
     else:
         for menu, piatti_prob in menu_rischio:
