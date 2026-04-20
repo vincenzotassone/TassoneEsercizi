@@ -77,6 +77,5 @@ def main():
             print(f'  • {menu["nome"]} (€{menu["prezzo"]})')
             print(f'      piatti problematici: {", ".join(nomi)}')
 
-
 if __name__ == "__main__":
     main()
